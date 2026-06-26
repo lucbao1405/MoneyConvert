@@ -1,0 +1,14 @@
+D:\MoneyConvert\bin\Debug\net10.0\MoneyConvert.exe
+D:\MoneyConvert\bin\Debug\net10.0\MoneyConvert.deps.json
+D:\MoneyConvert\bin\Debug\net10.0\MoneyConvert.runtimeconfig.json
+D:\MoneyConvert\bin\Debug\net10.0\MoneyConvert.dll
+D:\MoneyConvert\bin\Debug\net10.0\MoneyConvert.pdb
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.GeneratedMSBuildEditorConfig.editorconfig
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.AssemblyInfoInputs.cache
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.AssemblyInfo.cs
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.csproj.CoreCompileInputs.cache
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.dll
+D:\MoneyConvert\obj\Debug\net10.0\refint\MoneyConvert.dll
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.pdb
+D:\MoneyConvert\obj\Debug\net10.0\MoneyConvert.genruntimeconfig.cache
+D:\MoneyConvert\obj\Debug\net10.0\ref\MoneyConvert.dll
