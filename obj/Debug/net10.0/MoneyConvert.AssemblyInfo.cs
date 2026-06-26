@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MoneyConvert")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d85e2a7a69770b24c8ec1ca1178b6a98ad26a4ec")]
 [assembly: System.Reflection.AssemblyProductAttribute("MoneyConvert")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MoneyConvert")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

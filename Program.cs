@@ -8,7 +8,7 @@ namespace MoneyConvert
         {
             Console.WriteLine("Nhap so tien can chuyen doi Usd sang Vnd: ");
             double usd = Convert.ToDouble(Console.ReadLine());
-            double vnd = usd * 26000; // Example exchange rate
+            double vnd = usd * 26000;
             Console.WriteLine($"{usd} USD bang {vnd} VND.");
         }
     }
